@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التجارة الإلكترونية | كيف تعرض المواقع منتجاتها</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: #f4f6fb; color: #222; line-height: 1.9; transition: 0.3s; }
+header { background: linear-gradient(135deg, #4a148c, #8e24aa); color: white; text-align: center; padding: 40px 20px; }
+header h1 { font-size: 34px; margin-bottom: 8px; }
+header p { font-size: 18px; margin-bottom: 12px; }
+header .info { margin-top: 15px; background: rgba(255,255,255,0.2); display: inline-block; padding: 15px 25px; border-radius: 12px; text-align: right; }
+header .info p { font-size: 16px; margin-bottom: 4px; }
+button { background-color: #ffca28; color: #222; border: none; padding: 10px 22px; margin: 5px; border-radius: 12px; font-size: 16px; font-weight: bold; cursor: pointer; }
+button:hover { background-color: #ffb300; }
+main { max-width: 900px; margin: 30px auto; padding: 0 15px; }
+.card { background: white; padding: 25px; margin-bottom: 22px; border-radius: 16px; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+.card h2 { color: #4a148c; margin-bottom: 12px; font-size: 24px; }
+.card ul { padding-right: 20px; }
+.products { display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; }
+.product { background: #fafafa; border: 1px solid #eee; border-radius: 14px; padding: 15px; width: 250px; text-align: center; }
+.product img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; }
+.product h3 { margin: 10px 0 5px; }
+.price { color: #d81b60; font-weight: bold; font-size: 18px; }
+.price span { color: #999; font-size: 14px; text-decoration: line-through; }
+.buyBtn { background-color: #4a148c; color: white; width: 100%; margin-top: 10px; }
+.buyBtn:hover { background-color: #6a1b9a; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+table th, table td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+table th { background-color: #4a148c; color: white; }
+#welcomeMsg, #cartMsg { font-size: 19px; font-weight: bold; color: #ffeb3b; margin-top: 10px; }
+#cartMsg { color: #2e7d32; text-align: center; }
+footer { background-color: #222; color: white; text-align: center; padding: 15px; }
+@media (max-width: 600px) { header h1 { font-size: 26px; } .product { width: 100%; } }
+</style>
+</head>
+<body>
+
+<header>
+<h1>التجارة الإلكترونية</h1>
+<p>كيف تعرض المواقع منتجاتها وتجذب العملاء؟</p>
+<div class="info">
+<p><b>إعداد الطالبة:</b> أروى محمد ابراهيم</p>
+<p><b>الرقم الجامعي:</b> 2500820</p>
+<p><b>تحت إشراف:</b> الدكتورة مها زغلول</p>
+<p><b>القسم:</b> علوم الحاسب وتطوير الويب</p>
+</div>
+<br>
+<button id="welcomeBtn">اضغط هنا للترحيب 👋</button>
+<p id="welcomeMsg"></p>
+<button id="colorBtn">تغيير لون الخلفية 🎨</button>
+</header>
+
+<main>
+<section class="card">
+<h2>المقدمة</h2>
+<p>أصبحت التجارة الإلكترونية من أهم طرق البيع والشراء في العصر الحديث، حيث تعتمد المواقع على طريقة عرض المنتجات لجذب العملاء وزيادة المبيعات. فطريقة عرض الصورة والسعر والوصف تلعب دوراً كبيراً في قرار الشراء.</p>
+</section>
+
+<section class="card">
+<h2>كيف تعرض المواقع منتجاتها؟</h2>
+<ul>
+<li>عرض صور عالية الجودة للمنتج من أكثر من زاوية</li>
+<li>كتابة وصف واضح ومختصر للمنتج ومميزاته</li>
+<li>عرض السعر بوضوح مع وجود خصومات وعروض</li>
+<li>إضافة تقييمات وآراء العملاء السابقين</li>
+<li>توفير زر "أضف إلى السلة" بشكل واضح وسهل</li>
+<li>استخدام الفيديوهات القصيرة لعرض طريقة استخدام المنتج</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>نماذج لعرض المنتجات</h2>
+<div class="products">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="ساعة">
+<h3>ساعة ذكية</h3>
+<p class="price">2500 جنيه <span>بدلاً من 3200</span></p>
+<p>⭐⭐⭐⭐⭐ (120 تقييم)</p>
+<button class="buyBtn">أضف إلى السلة 🛒</button>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="حذاء">
+<h3>حذاء رياضي</h3>
+<p class="price">1800 جنيه <span>بدلاً من 2200</span></p>
+<p>⭐⭐⭐⭐ (85 تقييم)</p>
+<button class="buyBtn">أضف إلى السلة 🛒</button>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600" alt="سماعة">
+<h3>سماعات لاسلكية</h3>
+<p class="price">1200 جنيه <span>بدلاً من 1500</span></p>
+<p>⭐⭐⭐⭐⭐ (200 تقييم)</p>
+<button class="buyBtn">أضف إلى السلة 🛒</button>
+</div>
+</div>
+<p id="cartMsg"></p>
+</section>
+
+<section class="card">
+<h2>جدول مقارنة بين طرق العرض</h2>
+<table>
+<tr>
+<th>طريقة العرض</th>
+<th>التأثير على العميل</th>
+</tr>
+<tr>
+<td>صور عالية الجودة</td>
+<td>تزيد الثقة في المنتج</td>
+</tr>
+<tr>
+<td>وصف واضح</td>
+<td>يساعد العميل على فهم المنتج</td>
+</tr>
+<tr>
+<td>تقييمات العملاء</td>
+<td>تشجع على الشراء</td>
+</tr>
+<tr>
+<td>الخصومات والعروض</td>
+<td>تجذب عدد أكبر من العملاء</td>
+</tr>
+</table>
+</section>
+
+<section class="card">
+<button id="toggleBtn">إظهار / إخفاء الخاتمة</button>
+<div id="conclusion">
+<h2>الخاتمة</h2>
+<p>نستنتج أن نجاح أي موقع تجارة إلكترونية لا يعتمد فقط على جودة المنتج، بل على طريقة عرضه. فكلما كان العرض جذاباً وواضحاً وصادقاً، زادت ثقة العملاء وزادت المبيعات.</p>
+</div>
+</section>
+</main>
+
+<footer>
+<p>بحث جامعي © أروى محمد ابراهيم - 2500820 - تحت إشراف الدكتورة مها زغلول - 2026</p>
+</footer>
+
+<script>
+// زر رسالة الترحيب
+document.getElementById("welcomeBtn").addEventListener("click", function() {
+document.getElementById("welcomeMsg").textContent = "أهلاً بيك في متجرنا، نورتنا! 💗";
+alert("أهلاً بيك في متجرنا، نورتنا!");
+});
+
+// زر تغيير لون الخلفية
+document.getElementById("colorBtn").addEventListener("click", function() {
+const colors = ["#f4f6fb", "#fff3e0", "#e8f5e9", "#fce4ec", "#e3f2fd"];
+let randomColor = colors[Math.floor(Math.random() * colors.length)];
+document.body.style.backgroundColor = randomColor;
+});
+
+// زر إظهار / إخفاء الخاتمة
+document.getElementById("toggleBtn").addEventListener("click", function() {
+let conclusion = document.getElementById("conclusion");
+if (conclusion.style.display === "none") {
+conclusion.style.display = "block";
+} else {
+conclusion.style.display = "none";
+}
+});
+
+// أزرار أضف إلى السلة
+let cartCount = 0;
+let allBuyBtns = document.querySelectorAll(".buyBtn");
+allBuyBtns.forEach(function(btn) {
+btn.addEventListener("click", function() {
+cartCount++;
+document.getElementById("cartMsg").textContent = "تمت إضافة المنتج إلى السلة 🛒 - عدد المنتجات: " + cartCount;
+});
+});
+</script>
+</body>
+</html>
